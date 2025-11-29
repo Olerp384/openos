@@ -1,0 +1,8 @@
+{
+  "id": "state-1764415096273596561",
+  "status": "running",
+  "pid": 20786,
+  "bundle": "/tmp/runc-lite-test.FHwEUx/work/state-oci",
+  "rootfs": "/tmp/runc-lite-test.FHwEUx/work/state-oci/rootfs",
+  "created": "2025-11-29T11:18:16.276713562Z"
+}
